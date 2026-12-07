@@ -48,7 +48,7 @@
     <div class="container contact-grid">
 
       <div>
-        <form id="contact-form">
+        <form id="contact-form" action="https://formspree.io/f/mzegzbbk" method="POST">
           <div class="form-group">
             <label for="name">Full name</label>
             <input type="text" id="name" name="name" required>
@@ -65,6 +65,8 @@
             <label for="message">Message</label>
             <textarea id="message" name="message" required placeholder="Tell us about your current environment, what's not working, or what you're planning — the more context, the more useful our first reply."></textarea>
           </div>
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px;" aria-hidden="true">
+          <input type="hidden" name="_subject" value="New enquiry from lkinformatics website">
           <button type="submit" class="btn btn-primary">Send message <span class="btn-arrow">→</span></button>
           <p class="form-status"></p>
         </form>

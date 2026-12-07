@@ -61,17 +61,36 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   }
 
-  // Contact form (static demo — no backend wired up)
+  // Contact form: sends enquiries to Formspree, which emails them to the site owner
   var form = document.querySelector('#contact-form');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var status = document.querySelector('.form-status');
-      if (status) {
-        status.textContent = 'Message received. We will get back to you within one business day.';
-        status.classList.add('show', 'success');
+      var btn = form.querySelector('button[type="submit"]');
+      function show(msg, ok) {
+        if (!status) return;
+        status.textContent = msg;
+        status.classList.remove('success', 'error');
+        status.classList.add('show', ok ? 'success' : 'error');
       }
-      form.reset();
+      if (btn) btn.disabled = true;
+      fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { 'Accept': 'application/json' }
+      }).then(function (res) {
+        if (res.ok) {
+          show('Message received. We will get back to you within one business day.', true);
+          form.reset();
+        } else {
+          show('Sorry, the message could not be sent. Please email udhayakrishnan@lkinformatics.com directly.', false);
+        }
+      }).catch(function () {
+        show('Network error. Please try again or email udhayakrishnan@lkinformatics.com directly.', false);
+      }).then(function () {
+        if (btn) btn.disabled = false;
+      });
     });
   }
 
