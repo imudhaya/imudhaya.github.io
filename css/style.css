@@ -1194,3 +1194,8 @@ p { color: #334155; line-height: 1.7; }
 .site-footer h4 { color: #e2e8ee; }
 .logo, .logo span { color: #082030; }
 .site-footer .logo, .site-footer .logo span { color: #ffffff; }
+/* Logo + name slightly smaller */
+.logo { font-size: 1.55rem; }
+.footer-brand .logo, .site-footer .logo { font-size: 1.35rem; }
+@media (max-width: 900px) { .logo { font-size: 1.35rem; } }
+@media (max-width: 640px) { .logo { font-size: 1.15rem; } }
