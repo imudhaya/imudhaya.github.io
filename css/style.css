@@ -1155,3 +1155,16 @@ p { color: #334155; line-height: 1.7; }
 @media (max-width: 900px) { .logo-mark { height: 1.05em; } }
 @media (max-width: 640px) { .logo-mark { height: 1.05em; } }
 .logo { gap: 0.32em; }
+
+/* Infinity logo */
+.logo { align-items: center; }
+.logo-mark, .footer-brand .logo-mark { height: 1.5em; width: auto; }
+@media (max-width: 900px) { .logo-mark { height: 1.5em; width: auto; } }
+@media (max-width: 640px) { .logo-mark { height: 1.5em; width: auto; } }
+
+/* Ring logo trial */
+.logo-mark, .footer-brand .logo-mark { height: 1.7em; width: auto; }
+@media (max-width: 900px) { .logo-mark { height: 1.7em; width: auto; } }
+@media (max-width: 640px) { .logo-mark { height: 1.7em; width: auto; } }
+/* Company name in the ring logo's navy */
+.logo, .logo span { color: #082030; }
