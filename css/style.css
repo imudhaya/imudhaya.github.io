@@ -309,6 +309,7 @@ p { color: #334155; line-height: 1.7; }
 }
 
 .hero-content h1 {
+  font-size: clamp(2rem, 3.6vw, 3rem);
   margin-bottom: 1.4rem;
   color: #FFFFFF;
   text-shadow: 0 2px 20px rgba(0,0,0,0.5);
@@ -1119,7 +1120,7 @@ p { color: #334155; line-height: 1.7; }
   .logo { white-space: nowrap; font-size: 1.05rem; }
   .nav-cta .btn { display: none; }
   .hero-grid { padding: 4rem 1.5rem; }
-  .hero-content h1 { font-size: clamp(2rem, 9vw, 2.6rem); }
+  .hero-content h1 { font-size: clamp(1.8rem, 7vw, 2.2rem); }
   .page-header h1 { font-size: clamp(1.9rem, 8vw, 2.5rem); }
   .hero-cta { flex-wrap: wrap; }
   .detail-visual.has-image img { min-height: 0; height: auto; }
