@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="t">
+<title id="t">On-premise PLM migrated to the cloud and integrated with ERP, EDA tools and analytics reporting</title>
+<defs><style>
+.bg{fill:#EFE9DD}.card{fill:#FBF8F2}.teal{fill:#163F3C}.teal2{fill:#2B5E58}.olive{fill:#6F7B3F}.olivel{fill:#A7B06B}.olived{fill:#4F5A2B}.stone{fill:#CFC6B5}.stoned{fill:#9C927F}.acc{fill:#D9822B}.sh{fill:#163F3C;opacity:.13}
+.ln{fill:none;stroke:#163F3C;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.lnc{fill:none;stroke:#FBF8F2;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.dot{fill:none;stroke:#9C927F;stroke-width:3;stroke-dasharray:2 10;stroke-linecap:round}
+.thread{fill:none;stroke:#D9822B;stroke-width:9;stroke-linecap:round}
+.fb{fill:none;stroke:#D9822B;stroke-width:6;stroke-linecap:round;stroke-dasharray:4 16}
+.t{font-family:'Space Grotesk','DM Sans',Arial,Helvetica,sans-serif;font-weight:700;fill:#163F3C;font-size:30px}
+.ts{font-family:'DM Sans',Arial,Helvetica,sans-serif;font-weight:500;fill:#5C6B67;font-size:22px}
+.tc{fill:#FBF8F2}
+</style>
+
+<marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#D9822B"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#163F3C"/></marker>
+</defs>
+<rect class="bg" width="1200" height="900"/>
+<rect class="sh" x="132" y="472" width="170" height="260" rx="12"/><rect class="stoned" x="120" y="460" width="170" height="260" rx="12"/>
+<rect class="card" opacity=".35" x="138" y="482" width="134" height="30" rx="5"/><circle class="teal" cx="252" cy="497" r="5"/>
+<rect class="card" opacity=".35" x="138" y="528" width="134" height="30" rx="5"/><circle class="teal" cx="252" cy="543" r="5"/>
+<rect class="card" opacity=".35" x="138" y="574" width="134" height="30" rx="5"/><circle class="teal" cx="252" cy="589" r="5"/>
+<rect class="card" opacity=".35" x="138" y="620" width="134" height="30" rx="5"/><circle class="teal" cx="252" cy="635" r="5"/>
+<rect class="card" opacity=".35" x="138" y="666" width="134" height="30" rx="5"/><circle class="teal" cx="252" cy="681" r="5"/>
+<text class="t" x="205" y="780" text-anchor="middle">On-premise</text>
+<path class="thread" d="M250 440 C 280 330, 340 300, 400 300" marker-end="url(#ah)"/>
+<path class="sh" d="M420 420 C 360 420 350 330 420 320 C 420 240 520 210 560 260 C 600 190 720 210 720 290 C 800 290 800 420 730 420 Z" transform="translate(12 14)"/><path class="teal" d="M420 420 C 360 420 350 330 420 320 C 420 240 520 210 560 260 C 600 190 720 210 720 290 C 800 290 800 420 730 420 Z"/>
+<path class="olivel" d="M522.0 290 V360 A48.0 17.28 0 0 0 618.0 360 V290 Z"/><path d="M522.0 313.3333333333333 A48.0 17.28 0 0 0 618.0 313.3333333333333 M522.0 336.6666666666667 A48.0 17.28 0 0 0 618.0 336.6666666666667" fill="none" stroke="#163F3C" stroke-opacity=".55" stroke-width="3"/><ellipse class="stone" cx="570" cy="290" rx="48.0" ry="17.28"/><ellipse cx="570" cy="290" rx="48.0" ry="17.28" fill="none" stroke="#163F3C" stroke-opacity=".7" stroke-width="3"/>
+<text class="t tc" x="570" y="404" text-anchor="middle" font-size="28">Cloud PLM</text>
+<path class="ln" d="M730 360 C 840 360, 860 200, 892 200" stroke-dasharray="8 8"/>
+<path class="ln" d="M730 360 C 840 360, 860 450, 922 450" stroke-dasharray="8 8"/>
+<path class="ln" d="M730 360 C 840 360, 860 700, 892 700" stroke-dasharray="8 8"/>
+<ellipse class="sh" cx="988" cy="212" rx="74" ry="74"/><circle class="card" cx="980" cy="200" r="74"/><circle cx="980" cy="200" r="74" fill="none" stroke="#CFC6B5" stroke-width="3"/><text class="t" x="980" y="312" text-anchor="middle">ERP</text>
+<ellipse class="sh" cx="1018" cy="462" rx="74" ry="74"/><circle class="card" cx="1010" cy="450" r="74"/><circle cx="1010" cy="450" r="74" fill="none" stroke="#CFC6B5" stroke-width="3"/><text class="t" x="1010" y="562" text-anchor="middle">EDA</text>
+<ellipse class="sh" cx="988" cy="712" rx="74" ry="74"/><circle class="card" cx="980" cy="700" r="74"/><circle cx="980" cy="700" r="74" fill="none" stroke="#CFC6B5" stroke-width="3"/><text class="t" x="980" y="812" text-anchor="middle">Analytics</text>
+<g transform="translate(980 200)"><rect class="teal" x="-34" y="-40" width="68" height="80" rx="6"/><path class="lnc" d="M-20 -20h40 M-20 -2h40 M-20 16h24" stroke-width="5"/><circle class="acc" cx="22" cy="24" r="12"/></g>
+<g transform="translate(1010 450)"><rect class="olive" x="-30" y="-30" width="60" height="60" rx="6"/><rect class="olivel" x="-16" y="-16" width="32" height="32" rx="3"/><rect class="teal" x="-27" y="-44" width="6" height="14"/><rect class="teal" x="-27" y="30" width="6" height="14"/><rect class="teal" x="-44" y="-27" width="14" height="6"/><rect class="teal" x="30" y="-27" width="14" height="6"/><rect class="teal" x="-11" y="-44" width="6" height="14"/><rect class="teal" x="-11" y="30" width="6" height="14"/><rect class="teal" x="-44" y="-11" width="14" height="6"/><rect class="teal" x="30" y="-11" width="14" height="6"/><rect class="teal" x="5" y="-44" width="6" height="14"/><rect class="teal" x="5" y="30" width="6" height="14"/><rect class="teal" x="-44" y="5" width="14" height="6"/><rect class="teal" x="30" y="5" width="14" height="6"/><rect class="teal" x="21" y="-44" width="6" height="14"/><rect class="teal" x="21" y="30" width="6" height="14"/><rect class="teal" x="-44" y="21" width="14" height="6"/><rect class="teal" x="30" y="21" width="14" height="6"/></g>
+<g transform="translate(980 700)"><rect class="stoned" x="-38" y="8" width="16" height="30" rx="3"/><rect class="olive" x="-14" y="-12" width="16" height="50" rx="3"/><rect class="teal" x="10" y="-34" width="16" height="72" rx="3"/><path d="M-38 -6 L-6 -26 L18 -48 L36 -54" fill="none" stroke="#D9822B" stroke-width="5" stroke-linecap="round"/></g>
+<text class="ts" x="560" y="500" text-anchor="middle">BOMs, parts and changes</text><text class="ts" x="560" y="530" text-anchor="middle">flow to every system that needs them</text>
+</svg>

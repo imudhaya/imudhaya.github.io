@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 640" width="1920" height="640" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#061524"/><stop offset="1" stop-color="#0B2A42"/></linearGradient>
+<pattern id="m" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1E4A6B" stroke-width="1" opacity=".35"/></pattern>
+<pattern id="M" width="200" height="200" patternUnits="userSpaceOnUse"><path d="M200 0H0V200" fill="none" stroke="#1E4A6B" stroke-width="1.5" opacity=".7"/></pattern>
+<radialGradient id="g0" cx="0.75" cy="0.390625" r="0.3125" gradientUnits="objectBoundingBox" gradientTransform="translate(0.75 0.390625) scale(1 3.0) translate(-0.75 -0.390625)"><stop offset="0" stop-color="#0369A1" stop-opacity="0.55"/><stop offset="1" stop-color="#0369A1" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1920" height="640" fill="url(#bg)"/><rect width="1920" height="640" fill="url(#g0)"/>
+<rect width="1920" height="640" fill="url(#m)"/><rect width="1920" height="640" fill="url(#M)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M1180 120 L1300 260" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1300 260 L1450 150" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1450 150 L1620 90" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1620 90 L1750 230" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1750 230 L1640 380" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1640 380 L1400 410" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1400 410 L1300 260" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1450 150 L1750 230" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1620 90 L1850 120" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1850 120 L1750 230" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1400 410 L1230 400" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1230 400 L1300 260" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1640 380 L1800 470" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<path d="M1750 230 L1800 470" stroke="#7FB3D5" stroke-opacity="0.3" stroke-width="1.6"/>
+<circle cx="1180" cy="120" r="9" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1300" cy="260" r="6" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1450" cy="150" r="6" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1620" cy="90" r="9" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1750" cy="230" r="6" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1640" cy="380" r="6" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1400" cy="410" r="9" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1850" cy="120" r="6" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1230" cy="400" r="6" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<circle cx="1800" cy="470" r="9" fill="#061524" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+<rect x="1330" y="170" width="220" height="140" rx="10" fill="#0E3550" fill-opacity=".9" stroke="#38BDF8" stroke-opacity="0.95" stroke-width="3"/><path d="M1330 178 L1440 250 L1550 178 M1330 310 L1410 230 M1550 310 L1470 230" stroke="#38BDF8" stroke-opacity="0.8" stroke-width="2.5"/>
+<circle cx="1440" cy="240" r="170" stroke="#38BDF8" stroke-opacity="0.15" stroke-width="30"/>
+<path d="M700 380 C 900 320 1000 120 1180 140" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="2.5" stroke-dasharray="3 12"/>
+<g transform="translate(1180 140) rotate(-10)"><path d="M0 0 L-60 -22 L-48 0 L-60 22 Z M-48 0 L0 0" fill="#0E3550" stroke="#38BDF8" stroke-opacity="0.9" stroke-width="2.5"/></g>
+<text x="1440" y="450" fill="#7FB3D5" fill-opacity="0.4" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="14" text-anchor="middle" stroke="none" letter-spacing="1">RESPONSE WITHIN ONE BUSINESS DAY</text>
+</g>
+</svg>

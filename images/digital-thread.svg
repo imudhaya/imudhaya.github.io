@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="t">
+<title id="t">Digital thread: product data flows from concept and design through PLM to manufacturing and service, with field feedback returning to the start, and PLM linked to ERP and cloud</title>
+<defs><style>
+.bg{fill:#EFE9DD}.card{fill:#FBF8F2}.teal{fill:#163F3C}.teal2{fill:#2B5E58}.olive{fill:#6F7B3F}.olivel{fill:#A7B06B}.olived{fill:#4F5A2B}.stone{fill:#CFC6B5}.stoned{fill:#9C927F}.acc{fill:#D9822B}.sh{fill:#163F3C;opacity:.13}
+.ln{fill:none;stroke:#163F3C;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.lnc{fill:none;stroke:#FBF8F2;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.dot{fill:none;stroke:#9C927F;stroke-width:3;stroke-dasharray:2 10;stroke-linecap:round}
+.thread{fill:none;stroke:#D9822B;stroke-width:9;stroke-linecap:round}
+.fb{fill:none;stroke:#D9822B;stroke-width:6;stroke-linecap:round;stroke-dasharray:4 16}
+.t{font-family:'Space Grotesk','DM Sans',Arial,Helvetica,sans-serif;font-weight:700;fill:#163F3C;font-size:30px}
+.ts{font-family:'DM Sans',Arial,Helvetica,sans-serif;font-weight:500;fill:#5C6B67;font-size:22px}
+.tc{fill:#FBF8F2}
+</style>
+
+<marker id="ah" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#D9822B"/></marker>
+<marker id="aht" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#163F3C"/></marker>
+</defs>
+<rect class="bg" width="1200" height="900"/>
+<path class="fb" d="M1020.0 470.0 A420 265 0 0 1 180.0 469.99999999999994" marker-end="url(#ah)"/>
+<path class="thread" d="M180.0 419.99999999999994 A420 265 0 0 1 1020.0 420.0" marker-end="url(#ah)"/>
+<line class="dot" x1="180.0" y1="449.99999999999994" x2="600" y2="450"/>
+<line class="dot" x1="341.4221803632235" y1="241.17715029421868" x2="600" y2="450"/>
+<line class="dot" x1="858.5778196367764" y1="241.17715029421868" x2="600" y2="450"/>
+<line class="dot" x1="1020.0" y1="450.0" x2="600" y2="450"/>
+<line class="ln" x1="600" y1="450" x2="455" y2="610" stroke-dasharray="8 8"/>
+<rect class="sh" x="393" y="588" width="124" height="56" rx="28"/><rect class="olive" x="389" y="582" width="124" height="56" rx="28"/><text class="t tc" x="451" y="620" text-anchor="middle" font-size="24">ERP</text>
+<line class="ln" x1="600" y1="450" x2="745" y2="610" stroke-dasharray="8 8"/>
+<rect class="sh" x="683" y="588" width="124" height="56" rx="28"/><rect class="olive" x="679" y="582" width="124" height="56" rx="28"/><text class="t tc" x="741" y="620" text-anchor="middle" font-size="24">Cloud</text>
+<circle class="sh" cx="610" cy="464" r="118"/><circle class="teal" cx="600" cy="450" r="118"/><circle cx="600" cy="450" r="100" fill="none" stroke="#2B5E58" stroke-width="4"/>
+<path class="olivel" d="M552.0 398 V468 A48.0 17.28 0 0 0 648.0 468 V398 Z"/><path d="M552.0 421.3333333333333 A48.0 17.28 0 0 0 648.0 421.3333333333333 M552.0 444.6666666666667 A48.0 17.28 0 0 0 648.0 444.6666666666667" fill="none" stroke="#163F3C" stroke-opacity=".55" stroke-width="3"/><ellipse class="stone" cx="600" cy="398" rx="48.0" ry="17.28"/><ellipse cx="600" cy="398" rx="48.0" ry="17.28" fill="none" stroke="#163F3C" stroke-opacity=".7" stroke-width="3"/>
+<text class="t tc" x="600" y="516" text-anchor="middle" font-size="34">PLM</text>
+<ellipse class="sh" cx="188.0" cy="461.99999999999994" rx="78" ry="78"/><circle class="card" cx="180.0" cy="449.99999999999994" r="78"/><circle cx="180.0" cy="449.99999999999994" r="78" fill="none" stroke="#CFC6B5" stroke-width="3"/><g transform="translate(180.0 449.99999999999994)"><circle class="olivel" cx="0" cy="-10" r="27"/><path class="sh" d="M0 -37 A27 27 0 0 1 0 17 A20 27 0 0 0 0 -37z"/><rect class="stoned" x="-13" y="16" width="26" height="10" rx="3"/><rect class="teal" x="-10" y="28" width="20" height="9" rx="4"/><path class="ln" d="M-44 -10h-10 M44 -10h10 M0 -50v-10 M-31 -41l-7 -7 M31 -41l7 -7" stroke="#D9822B" stroke-width="5"/></g><text class="t" x="180.0" y="568.0" text-anchor="middle">Concept</text>
+<ellipse class="sh" cx="349.4221803632235" cy="253.17715029421868" rx="78" ry="78"/><circle class="card" cx="341.4221803632235" cy="241.17715029421868" r="78"/><circle cx="341.4221803632235" cy="241.17715029421868" r="78" fill="none" stroke="#CFC6B5" stroke-width="3"/><g transform="translate(341.4221803632235 241.17715029421868)"><rect class="teal" x="-46" y="-40" width="92" height="64" rx="6"/><rect class="card" x="-39" y="-33" width="78" height="50" rx="2"/><path class="olive" d="M-26 8 L-26 -22 L-10 -22 L-10 -4 L22 -4 L22 8 Z"/><path class="olived" d="M22 -4 L28 -9 L28 3 L22 8Z"/><path class="olivel" d="M-26 -22 L-20 -27 L-4 -27 L-10 -22Z M-10 -4 L-4 -9 L28 -9 L22 -4Z"/><rect class="teal2" x="-6" y="24" width="12" height="12"/><rect class="teal" x="-24" y="35" width="48" height="7" rx="3"/></g><text class="t" x="341.4221803632235" y="359.1771502942187" text-anchor="middle">Design</text>
+<ellipse class="sh" cx="866.5778196367764" cy="253.17715029421868" rx="78" ry="78"/><circle class="card" cx="858.5778196367764" cy="241.17715029421868" r="78"/><circle cx="858.5778196367764" cy="241.17715029421868" r="78" fill="none" stroke="#CFC6B5" stroke-width="3"/><g transform="translate(858.5778196367764 241.17715029421868)"><path class="teal" d="M-48 40 V-4 L-26 -20 V-4 L-4 -20 V-4 L18 -20 V-4 L48 -4 V40 Z"/><rect class="teal2" x="24" y="-44" width="14" height="40"/><rect class="card" x="-36" y="8" width="14" height="12" rx="2"/><rect class="card" x="-14" y="8" width="14" height="12" rx="2"/><rect class="acc" x="12" y="14" width="18" height="26" rx="2"/><circle class="stone" cx="40" cy="-52" r="8"/><circle class="stone" cx="52" cy="-60" r="6" opacity=".7"/></g><text class="t" x="858.5778196367764" y="359.1771502942187" text-anchor="middle">Manufacture</text>
+<ellipse class="sh" cx="1028.0" cy="462.0" rx="78" ry="78"/><circle class="card" cx="1020.0" cy="450.0" r="78"/><circle cx="1020.0" cy="450.0" r="78" fill="none" stroke="#CFC6B5" stroke-width="3"/><g transform="translate(1020.0 450.0)"><g class="teal"><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(0)"/><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(45)"/><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(90)"/><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(135)"/><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(180)"/><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(225)"/><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(270)"/><rect x="-8" y="-46" width="16" height="18" rx="3" transform="rotate(315)"/></g><circle class="teal" r="34"/><circle class="card" r="13"/><path d="M-6 6 L30 42" stroke="#D9822B" stroke-width="12" stroke-linecap="round"/><circle cx="34" cy="46" r="11" fill="none" stroke="#D9822B" stroke-width="7"/></g><text class="t" x="1020.0" y="568.0" text-anchor="middle">Service</text>
+<text class="ts" x="600" y="785" text-anchor="middle">Field feedback returns to the start</text>
+</svg>
