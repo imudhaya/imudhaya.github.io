@@ -424,7 +424,8 @@ p { color: #334155; line-height: 1.7; }
   background-image: url('../images/header-services.svg?v=2');
 }
 .page-header-contact .page-header-bg {
-  background-image: url('../images/header-contact.svg?v=1');
+  background-image: url('../images/header-contact.jpg?v=1');
+  background-position: 65% center;
 }
 
 /* ============================================
