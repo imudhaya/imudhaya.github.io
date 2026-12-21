@@ -240,10 +240,10 @@ p { color: #334155; line-height: 1.7; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('../images/hero-cad-print.jpg?v=1');
+  background-image: url('../images/hero-assembly.jpg?v=1');
   background-size: cover;
   background-position: center;
-  filter: brightness(0.5) saturate(0.85);
+  filter: brightness(0.42) saturate(0.85);
   transition: transform 12s ease;
 }
 .hero:hover .hero-bg { transform: scale(1.03); }
