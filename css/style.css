@@ -240,10 +240,10 @@ p { color: #334155; line-height: 1.7; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('../images/hero-home.jpg?v=1');
+  background-image: url('../images/hero-cad-print.jpg?v=1');
   background-size: cover;
   background-position: center;
-  filter: brightness(0.55) saturate(0.9);
+  filter: brightness(0.5) saturate(0.85);
   transition: transform 12s ease;
 }
 .hero:hover .hero-bg { transform: scale(1.03); }
@@ -273,6 +273,23 @@ p { color: #334155; line-height: 1.7; }
 }
 
 .hero-content { max-width: 600px; }
+
+/* Centred hero (stats panel removed) */
+.hero-grid {
+  grid-template-columns: 1fr;
+  justify-items: center;
+  text-align: center;
+}
+.hero-grid .hero-content { max-width: 780px; margin: 0 auto; }
+.hero-grid .hero-eyebrow { justify-content: center; }
+.hero-grid .hero-eyebrow::after {
+  content: '';
+  width: 32px;
+  height: 1px;
+  background: var(--cyan);
+}
+.hero-grid .lede { margin-left: auto; margin-right: auto; }
+.hero-grid .hero-cta { justify-content: center; }
 
 .hero-eyebrow {
   font-family: var(--font-mono);
