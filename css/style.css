@@ -657,6 +657,8 @@ p { color: #334155; line-height: 1.7; }
   background: var(--border);
   border: 1px solid var(--border);
 }
+/* Odd card count: last card spans the full row */
+.industries-detail-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 .industry-detail-card {
   background: var(--surface-2);
